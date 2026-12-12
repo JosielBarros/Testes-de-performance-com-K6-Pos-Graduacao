@@ -1,0 +1,27 @@
+[
+    {
+        "term": "notebook",
+        "page": 1,
+        "limit": 10
+    },
+    {
+        "term": "mouse",
+        "page": 1,
+        "limit": 10
+    },
+    {
+        "term": "teclado",
+        "page": 1,
+        "limit": 10
+    },
+    {
+        "term": "monitor",
+        "page": 1,
+        "limit": 10
+    },
+    {
+        "term": "smartphone",
+        "page": 1,
+        "limit": 10
+    }
+]
